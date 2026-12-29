@@ -1,0 +1,10 @@
+Project log - Pravinkumar V S - Mon Dec 28 10:27:57 PM IST 2026
+Linux pravins-laptop 7.0.0-48-generic #48-Ubuntu SMP PREEMPT_DYNAMIC Wed Dec  2 13:12:37 UTC 2026 x86_64 GNU/Linux
+Description:	Ubuntu 26.04.1 LTS
+Model name:                              Intel(R) Core(TM) i3-1005G1 CPU @ 1.20GHz
+               total        used        free      shared  buff/cache   available
+Mem:           6.8Gi       4.7Gi       803Mi       1.1Gi       2.5Gi       2.1Gi
+Swap:          8.0Gi       108Mi       7.9Gi
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/nvme0n1p2  233G   53G  169G  24% /
+Baseline: hardware, OS and command-line basics recorded.

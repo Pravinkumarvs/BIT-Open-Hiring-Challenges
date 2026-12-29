@@ -1,0 +1,7 @@
+Sum: 63
+Even: [12, 20]
+12 pass
+7 fail
+9 fail
+20 pass
+15 pass
